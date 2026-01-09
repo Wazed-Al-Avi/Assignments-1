@@ -47,13 +47,14 @@ align-items: center;
 .section-info{
     width: 1360px;
     margin: 70px 120px 134px;
-    border: 1px solid red;
+    border: 1px ;
 }
 .first-btn button{
 color: #30b868;
 border-radius: 8px;
 padding: 8px 12px 8px 34px;
 font-weight: 16px;
+cursor: pointer;
 }
 .first-btn{
     padding: 0 565.5px;
@@ -78,6 +79,8 @@ color: white;
      background-color: #30b868;
     color: white;
     padding: 16px 46px 16px 16px;
+    cursor: pointer;
+    border: none;
 }
  .btn-2 .btn2{
     color: white;
@@ -85,9 +88,82 @@ color: white;
     padding: 16px 16px 16px 46px;
     border: 1px solid white;
     background-color: #ffffff00;
+    cursor: pointer;
+    border-radius: 4px;
 }
 .btn-2{
     justify-content: center;
     gap: 16px;
     padding: 32px 447.5px 0px 447.5px;
+}
+
+.card-container{
+    max-width: 1600px;
+    background-color: #ffffff;
+    margin-top: none;
+} 
+.circle-image{
+    width: 60px;
+    height: 60px;
+border-radius: 50%;
+object-fit: over;
+background-color: rgb(233, 37, 37);
+}
+.circle-image img{
+    width: 32px;
+    height: 32px;
+    padding: 1.5px 2.5px 1.5px 2.5px;
+}
+.card-container .card-header h1{
+    font-size: 48px;
+    font-weight: 700px;
+    line-height: 58px;
+    margin: auto 120px ;
+    text-align: center;
+    padding: 50px 292px 0 285px;
+}
+.card-container .card-header p{
+     font-size: 16px;
+    font-weight: 400px;
+    line-height: 24px;
+    margin: auto 120px ;
+    text-align: center;
+    padding: 16px 292px 0 285px;
+}
+.card-styles{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    margin: 44px 120px 0 120px;
+    max-width: 1360px;
+}
+.card-container .card{
+    border: 1px solid;
+    border-style: none;
+    border-radius: 8px;
+    width: 322px;
+    height: 300px;
+    box-shadow: 0 0  8px 0 rgba(0, 0, 0, 0.63);
+    
+}
+.card-styles .card img{
+    margin: 69.5px 131px 0 131px;
+    justify-content: center;
+    align-items: center;
+}
+.card-styles .card h3{
+    font-size: 24px ;
+    font-weight: 600px;
+    text-align: center;
+    line-height: 29px;
+    margin: 16px 24px 0 24px;
+}
+.card-styles .card p{
+    width: 274px;
+    height: 40px;
+    font-size: 16px ;
+    font-weight: 400px;
+    text-align: center;
+    line-height: 20px;
+    margin: 16px 24px 69.5px 16px;
 }
