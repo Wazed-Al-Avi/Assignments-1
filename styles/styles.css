@@ -74,7 +74,7 @@ color: white;
     font-size: 18px;
     text-align: center;
 }
-  .btn-2 .btn1{
+ .btn1{
     font-size: 16px;
      background-color: #30b868;
     color: white;
@@ -179,7 +179,7 @@ background-color: rgb(233, 37, 37);
     gap: 60px;
 } 
 .banner-logo img{
-    max-width: 1360px;
+ max-width: 1360px;
  width: 600px;
  height: 600px;
  padding: 120px 0px 120px 120px ;
@@ -220,3 +220,50 @@ padding: 120px 120px 120px 0px ;
     margin-top: 40px;
     text-align: left;
  }
+.challenge-section{
+    background-color:rgba(247,246,242,1);
+    max-width: 1600px;
+    height: 506;
+    margin-top: none;
+}
+.challenge-info{
+    width: 1360px;
+    padding: 2px 120px 120px 120px;
+}
+.challenge-info .info1{
+    text-align: center;
+    margin: 80px 40px 0 40px;
+}
+.challenge-info .info2{
+    text-align: center;
+    margin: 24px 40px 40px 80px;
+}
+.challenge-info .info1 h1{
+font-size: 40px;
+font-weight: 700px ;
+line-height: 48px;
+width: 1280px ;
+height: 48px;
+margin: 80px 40px 0px 40px ;
+}
+.challenge-info .info1 p{
+font-size: 16px;
+font-weight: 400px ;
+line-height: 28px;
+width: 1280px ;
+height: 48px;
+margin: 16px 40px 0px 40px ;
+}
+.challenge-info .info2 p{
+font-size: 16px;
+font-weight: 400px ;
+line-height: 20px;
+height: 20px;
+margin: 16px 40px 80px 40px ;
+justify-content: center;
+}
+.challenge-info .info2 button{
+    width: 194px;
+    height: 52px;
+    margin: 24px 543px 0 543px;
+}
