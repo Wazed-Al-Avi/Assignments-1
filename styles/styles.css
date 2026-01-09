@@ -97,7 +97,7 @@ color: white;
     padding: 32px 447.5px 0px 447.5px;
 }
 
-.card-container{
+.card-container {
     max-width: 1600px;
     background-color: #ffffff;
     margin-top: none;
@@ -166,4 +166,57 @@ background-color: rgb(233, 37, 37);
     text-align: center;
     line-height: 20px;
     margin: 16px 24px 69.5px 16px;
+    padding: 120px 120px 120px 120px;
 }
+.banner-section{
+     max-width: 1600px;
+     height: 840px;
+    background-color: #ffffff;
+    margin-top: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+} 
+.banner-logo img{
+    max-width: 1360px;
+ width: 600px;
+ height: 600px;
+ padding: 120px 0px 120px 120px ;
+}
+.banner-info{
+    max-width: 1360px;
+padding: 120px 120px 120px 0px ;
+}
+.banner-info h1{
+    font-size: 48px;
+    font-weight: 700px ;
+    line-height: 58px ;
+    width: 700px;
+    height: 116px;
+    margin-top: 16px;
+ }
+ .heading-p{
+    font-size: 16px;
+    font-weight: 500px ;
+    line-height: 20px;
+    width: 700px;
+    height: 20px;
+    color: #30b868;
+ }
+ .banner-info p{
+    color: #627382;
+     font-size: 16px;
+    font-weight: 500px ;
+    line-height: 20px;  
+    margin-top: 16px;
+    text-align: left;
+ }
+ .banner-info li{
+    color: #627382;
+     font-size: 16px;
+    font-weight: 400px ;
+    line-height: 20px;  
+    margin-top: 40px;
+    text-align: left;
+ }
